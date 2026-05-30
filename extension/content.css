@@ -1,0 +1,81 @@
+.yt-obsidian-button {
+  align-items: center;
+  background: #1f6feb;
+  border: 0;
+  border-radius: 18px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  gap: 6px;
+  height: 36px;
+  margin-left: 8px;
+  padding: 0 14px;
+  white-space: nowrap;
+}
+
+.yt-obsidian-button:hover {
+  background: #2f81f7;
+}
+
+.yt-obsidian-button:disabled {
+  background: #8b949e;
+  cursor: wait;
+}
+
+.yt-obsidian-progress {
+  align-items: center;
+  color: var(--yt-spec-text-secondary);
+  display: inline-flex;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 12px;
+  gap: 8px;
+  margin-left: 8px;
+  max-width: 520px;
+  min-width: 260px;
+  vertical-align: middle;
+}
+
+.yt-obsidian-progress-track {
+  background: rgba(31, 111, 235, 0.18);
+  border-radius: 999px;
+  display: inline-flex;
+  height: 8px;
+  overflow: hidden;
+  width: 120px;
+}
+
+.yt-obsidian-progress-fill {
+  background: #1f6feb;
+  border-radius: 999px;
+  display: inline-flex;
+  height: 8px;
+  transition: width 240ms ease;
+  width: 0;
+}
+
+.yt-obsidian-status {
+  display: inline-block;
+  max-width: 360px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.yt-obsidian-progress.is-error {
+  color: #f85149;
+}
+
+.yt-obsidian-progress.is-error .yt-obsidian-progress-fill {
+  background: #f85149;
+}
+
+.yt-obsidian-progress.is-ok {
+  color: #2ea043;
+}
+
+.yt-obsidian-progress.is-ok .yt-obsidian-progress-fill {
+  background: #2ea043;
+}

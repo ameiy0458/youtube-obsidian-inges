@@ -1,0 +1,3 @@
+display_name: YouTube Obsidian Ingest
+short_description: Configure YouTube to Obsidian ingest.
+default_prompt: Help me install, configure, or debug youtube-obsidian-ingest.

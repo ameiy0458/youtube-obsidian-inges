@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube to Obsidian Tutorial Notes",
+  "version": "0.1.0",
+  "description": "Transcribe YouTube videos locally and generate Obsidian tutorial notes with DeepSeek.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*",
+    "http://localhost:8765/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/watch*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "YouTube to Obsidian"
+  }
+}
+
