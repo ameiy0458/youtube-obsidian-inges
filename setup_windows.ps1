@@ -8,6 +8,10 @@ if (-not (Get-Command $python -ErrorAction SilentlyContinue)) {
     throw "Python was not found. Install Python 3.10+ first."
 }
 
+if (-not (Get-Command ffmpeg -ErrorAction SilentlyContinue)) {
+    Write-Warning "ffmpeg was not found on PATH. Install ffmpeg or run install_easy.ps1."
+}
+
 if (-not (Test-Path -LiteralPath $venv)) {
     & $python -m venv $venv
 }

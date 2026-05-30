@@ -40,7 +40,7 @@ async function save() {
     values[field] = field === "maxVideoMinutes" ? Number(input.value || 180) : input.value;
   }
   await storageSet(values);
-  setStatus("Settings saved.");
+  setStatus("设置已保存。");
 }
 
 async function health() {
@@ -51,7 +51,7 @@ async function health() {
     data.deepseekApiKey.savedInExtension = Boolean(values.deepseekApiKey);
     setStatus(data);
   } catch (error) {
-    setStatus(`Local service unavailable: ${error.message}`);
+    setStatus(`本地服务不可用：${error.message}`);
   }
 }
 

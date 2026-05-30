@@ -10,8 +10,9 @@ Use this skill when helping with the `youtube-obsidian-ingest` project: a Window
 ## Quick Workflow
 
 1. Inspect the repo root first. Expected folders are `extension/`, `local_service/`, `tools/`, and `skill/youtube-obsidian-ingest/`.
-2. For setup issues, verify Windows, Python 3.10+, Chrome, `ffmpeg`, a DeepSeek API key, and an Obsidian vault path.
+2. For setup issues, prefer `.\install_easy.ps1` first. It checks/installs Python and ffmpeg, installs Python dependencies, registers auto-start, and creates a Chrome shortcut with the local extension enabled.
 3. For local service issues, run or inspect:
+   - `.\install_easy.ps1`
    - `.\setup_windows.ps1`
    - `.\run_service.ps1`
    - `Invoke-RestMethod http://127.0.0.1:8765/health`
@@ -32,6 +33,7 @@ Use this skill when helping with the `youtube-obsidian-ingest` project: a Window
 
 - If a video is rejected as too long, check `maxVideoMinutes` in the extension settings and `DEFAULT_MAX_MINUTES` in `local_service/server.py`.
 - If the button does not appear, reload the unpacked extension at `chrome://extensions` and refresh the YouTube page.
+- If the user does not want to load the extension manually, use the desktop shortcut created by `install_easy.ps1`; it launches Chrome with `--load-extension`.
 - If the service is unavailable, start `.\run_service.ps1` and check `/health`.
 - If `yt-dlp` or `ffmpeg` is missing, install them or set `YT_DLP_PATH` / `FFMPEG_PATH`.
 - If notes are not written, verify the vault root, `rawDir`, `sourcesDir`, and `schemaPath` settings.
