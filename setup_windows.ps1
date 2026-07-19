@@ -17,6 +17,7 @@ if (-not (Test-Path -LiteralPath $venv)) {
 }
 
 $venvPython = Join-Path $venv "Scripts\python.exe"
+& $venvPython -m ensurepip --upgrade
 & $venvPython -m pip install --upgrade pip
 & $venvPython -m pip install -r (Join-Path $projectRoot "requirements.txt")
 

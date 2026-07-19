@@ -14,4 +14,4 @@ if (-not (Test-Path -LiteralPath $server)) {
     throw "Server script not found: $server"
 }
 
-& $python $server
+& $python -m local_service.server

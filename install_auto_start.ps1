@@ -23,7 +23,7 @@ if ($null -ne $existingTask) {
     Stop-ScheduledTask -TaskName $taskName -ErrorAction SilentlyContinue
 }
 
-$action = New-ScheduledTaskAction -Execute $python -Argument "`"$server`"" -WorkingDirectory $projectRoot
+$action = New-ScheduledTaskAction -Execute $python -Argument "-m local_service.server" -WorkingDirectory $projectRoot
 $trigger = New-ScheduledTaskTrigger -AtLogOn
 $principal = New-ScheduledTaskPrincipal -UserId $env:USERNAME -LogonType Interactive -RunLevel Limited
 $settings = New-ScheduledTaskSettingsSet `
